@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 500 600" fill="none">
+  <rect width="500" height="600" rx="24" fill="#DDF0F1"/>
+  <!-- Woman silhouette -->
+  <circle cx="250" cy="200" r="60" fill="#02779A" opacity="0.2"/>
+  <rect x="190" y="270" width="120" height="160" rx="20" fill="#02779A" opacity="0.15"/>
+  <!-- Laptop -->
+  <rect x="160" y="380" width="180" height="110" rx="8" fill="#02779A" opacity="0.25"/>
+  <rect x="170" y="388" width="160" height="85" rx="4" fill="#fff" opacity="0.6"/>
+  <rect x="130" y="490" width="240" height="8" rx="4" fill="#02779A" opacity="0.2"/>
+  <!-- Chat bubbles -->
+  <rect x="300" y="150" width="120" height="40" rx="12" fill="#02779A" opacity="0.3"/>
+  <rect x="310" y="162" width="60" height="6" rx="3" fill="#fff" opacity="0.5"/>
+  <rect x="310" y="174" width="40" height="6" rx="3" fill="#fff" opacity="0.4"/>
+  <rect x="80" y="200" width="100" height="40" rx="12" fill="#02779A" opacity="0.15"/>
+  <rect x="90" y="212" width="50" height="6" rx="3" fill="#02779A" opacity="0.2"/>
+  <rect x="90" y="224" width="35" height="6" rx="3" fill="#02779A" opacity="0.15"/>
+  <!-- Plus icon -->
+  <circle cx="250" cy="540" r="24" fill="#02779A" opacity="0.12"/>
+  <rect x="244" y="528" width="12" height="24" rx="3" fill="#02779A" opacity="0.3"/>
+  <rect x="238" y="534" width="24" height="12" rx="3" fill="#02779A" opacity="0.3"/>
+  <!-- Text label -->
+  <text x="250" y="570" text-anchor="middle" font-family="Inter, sans-serif" font-size="11" fill="#02779A" opacity="0.5">Photo: consultation en ligne</text>
+</svg>
